@@ -3,7 +3,7 @@ import mysql.connector
 import pandas as pd #biblioteca do Pyhton que trabalha com dados em formato de tabelas
 from config import SENHA
 
-#classe que retorna a conexão com o banco
+#função que retorna a conexão com o banco
 def conectar():
     return mysql.connector.connect(
         host="localhost", user="root", password=SENHA, database="nena"
